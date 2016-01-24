@@ -1,5 +1,6 @@
 ## Vítejte na Úrovňopedii!
 Welcome to the levels wiki!
+* Prosím vás, skloňujte Cecflit -u m. neživ.
 
 ## TeraTux REBORN
 Tak trochu kola vycucaná z prstu
