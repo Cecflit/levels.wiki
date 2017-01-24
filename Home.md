@@ -8,4 +8,4 @@ Tak trochu kola vycucaná z prstu
 * [TeraTux REBORN! 2nd edition](https://www.dropbox.com/s/vjy09bcqv1g9lpe/tt_reborn2.zip?dl=0)
 
 ## IRC kanál
-Fungují kanály #cecflit a ##cecflit. #cecflit je pro všechny otravné fanoušky a na ##cecflit je vstup povolen pouze pro členy Cecflitu.
+Žádný trvale držený kanál zatím není.
